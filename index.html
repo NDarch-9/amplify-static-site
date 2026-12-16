@@ -1,40 +1,99 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>موقعي على AWS Amplify</title>
+  <title>Nada Mesfer | AWS Certified Engineer</title>
+  <meta name="description" content="Portfolio of Nada Mesfer: Computer Science graduate with Honors, AWS Certified Solutions Architect – Associate and AWS Certified Cloud Practitioner.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <p class="tag">Cloud Task 4</p>
-    <h1>أهلاً، هذا موقعي المنشور على AWS Amplify</h1>
-    <p class="lead">موقع ثابت بسيط مكتوب بـ HTML وCSS، ويتحدّث تلقائياً كل ما أرفع تعديل على GitHub.</p>
-    <a class="btn" href="#steps">شوف كيف تم النشر</a>
+ 
+  <header class="hero dark">
+    <nav class="nav">
+      <a class="brand" href="#top">Nada Mesfer</a>
+      <div class="nav-links">
+        <a href="#certs">Certifications</a>
+        <a href="#education">Education</a>
+        <a href="#deploy">Deployment</a>
+      </div>
+      <a class="pill" href="#certs">View certifications</a>
+    </nav>
+ 
+    <div class="hero-grid" id="top">
+      <div class="hero-text">
+        <p class="kicker">Computer Science Engineer</p>
+        <h1>Nada Mesfer<span class="soft">AWS Certified Engineer</span></h1>
+        <p class="lead">Computer Science graduate with Honors, certified by Amazon Web Services as a Solutions Architect – Associate and Cloud Practitioner. This is my first site deployed with AWS Amplify from a GitHub repository.</p>
+        <div class="actions">
+          <a class="btn primary" href="#certs">My certifications</a>
+          <a class="btn ghost" href="#deploy">How I deployed it</a>
+        </div>
+ 
+        <ol class="hero-list">
+          <li><span class="num">01</span>AWS Certified Solutions Architect – Associate</li>
+          <li><span class="num">02</span>AWS Certified Cloud Practitioner</li>
+          <li><span class="num">03</span>B.Sc. in Computer Science, with Honors</li>
+        </ol>
+      </div>
+ 
+      <div class="orbs" aria-hidden="true">
+        <span class="orb o1"></span>
+        <span class="orb o2"></span>
+        <span class="orb o3"></span>
+      </div>
+    </div>
   </header>
-
+ 
   <main>
-    <section id="steps">
-      <h2>خطوات النشر</h2>
-      <ol class="steps">
-        <li>كتبت الموقع بـ HTML وCSS</li>
-        <li>رفعت الكود إلى مستودع GitHub</li>
-        <li>ربطت المستودع بـ AWS Amplify (الفرع main)</li>
-        <li>Amplify بنى الموقع ونشره على رابط عام</li>
-        <li>أي Commit جديد يعيد النشر تلقائياً</li>
+    <section id="certs" class="light">
+      <h2>Professional certifications<span class="soft">Certified by Amazon Web Services</span></h2>
+      <div class="cards">
+        <article class="card">
+          <div class="badge">SAA</div>
+          <h3>AWS Certified Solutions Architect – Associate</h3>
+          <p>Designing secure, scalable and highly available systems on AWS.</p>
+        </article>
+        <article class="card">
+          <div class="badge">CLF</div>
+          <h3>AWS Certified Cloud Practitioner</h3>
+          <p>Cloud fundamentals, core AWS services, security and pricing.</p>
+        </article>
+      </div>
+    </section>
+ 
+    <section id="education" class="dark">
+      <h2>Education<span class="soft">B.Sc. in Computer Science</span></h2>
+      <div class="stats">
+        <div class="stat"><strong>Honors</strong><span>Graduated with honors</span></div>
+        <div class="stat"><strong>2</strong><span>AWS certifications</span></div>
+        <div class="stat"><strong>1</strong><span>Site live on Amplify</span></div>
+      </div>
+    </section>
+ 
+    <section id="deploy" class="light">
+      <h2>Deployment journey<span class="soft">From code to a public URL</span></h2>
+      <ol class="flow">
+        <li><span class="dot">01</span>Built the site with HTML and CSS</li>
+        <li><span class="dot">02</span>Pushed the code to GitHub</li>
+        <li><span class="dot">03</span>Connected the repo to Amplify (main branch)</li>
+        <li><span class="dot">04</span>Amplify deployed it to a public URL</li>
+        <li><span class="dot">05</span>Every new commit redeploys automatically</li>
       </ol>
     </section>
-
-    <section>
-      <h2>عنّي</h2>
-      <p>اسمي: <strong>ندى مسفر</strong></p>
-      <p>أتعلم حالياً الحوسبة السحابية (Cloud Computing).</p>
-    </section>
   </main>
-
-  <footer>
-    <p>النسخة 1.0 — تم النشر بواسطة AWS Amplify</p>
+ 
+  <footer class="thanks">
+    <div class="orbs small" aria-hidden="true">
+      <span class="orb o1"></span>
+      <span class="orb o3"></span>
+    </div>
+    <h2>Thank you for visiting<span class="soft">My first deployment on AWS Amplify</span></h2>
+    <p class="version">Version 1.0 — Nada Mesfer</p>
   </footer>
+ 
 </body>
 </html>
